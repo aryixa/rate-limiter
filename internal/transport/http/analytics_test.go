@@ -12,8 +12,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/Rimaz17/RateGuard/internal/domain"
-	httptransport "github.com/Rimaz17/RateGuard/internal/transport/http"
+	"github.com/aryixa/rate-limiter/internal/domain"
+	httptransport "github.com/aryixa/rate-limiter/internal/transport/http"
 )
 
 // stubReporter answers with a fixed report and records the query.

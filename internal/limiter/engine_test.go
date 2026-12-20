@@ -6,7 +6,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/Rimaz17/RateGuard/internal/limiter"
+	"github.com/aryixa/rate-limiter/internal/limiter"
 )
 
 // t0 is an arbitrary instant; the engine only ever looks at differences.

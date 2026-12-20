@@ -5,8 +5,8 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/Rimaz17/RateGuard/internal/cache"
-	"github.com/Rimaz17/RateGuard/internal/domain"
+	"github.com/aryixa/rate-limiter/internal/cache"
+	"github.com/aryixa/rate-limiter/internal/domain"
 )
 
 // DefaultTTL is how long a cached entry lives without an invalidation. It is

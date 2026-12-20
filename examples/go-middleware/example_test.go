@@ -4,7 +4,7 @@ import (
 	"log"
 	"net/http"
 
-	rateguard "github.com/Rimaz17/RateGuard/examples/go-middleware"
+	rateguard "github.com/aryixa/rate-limiter/examples/go-middleware"
 )
 
 // Protecting a service takes a client and one wrapped handler.

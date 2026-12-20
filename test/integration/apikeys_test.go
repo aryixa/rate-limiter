@@ -14,8 +14,8 @@ import (
 
 	"github.com/jackc/pgx/v5/pgxpool"
 
-	"github.com/Rimaz17/RateGuard/internal/domain"
-	"github.com/Rimaz17/RateGuard/internal/storage/postgres"
+	"github.com/aryixa/rate-limiter/internal/domain"
+	"github.com/aryixa/rate-limiter/internal/storage/postgres"
 )
 
 var testKeyEncoding = base32.NewEncoding("abcdefghijklmnopqrstuvwxyz234567").WithPadding(base32.NoPadding)

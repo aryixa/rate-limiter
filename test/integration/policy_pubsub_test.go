@@ -12,7 +12,7 @@ import (
 
 	"github.com/redis/go-redis/v9"
 
-	"github.com/Rimaz17/RateGuard/internal/policy"
+	"github.com/aryixa/rate-limiter/internal/policy"
 )
 
 // observed wraps an Invalidator and records what reaches it, so tests can

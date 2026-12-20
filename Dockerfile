@@ -15,7 +15,7 @@ ARG TARGETOS TARGETARCH
 RUN --mount=type=cache,target=/go/pkg/mod \
     --mount=type=cache,target=/root/.cache/go-build \
     CGO_ENABLED=0 GOOS=$TARGETOS GOARCH=$TARGETARCH \
-    go build -trimpath -ldflags="-s -w" -o /out/rateguard ./cmd/rateguard
+    go build -trimpath -ldflags="-s -w" -o /out/rateguard ./cmd/rate-limiter
 
 # Static binary on distroless: no shell, no package manager, non-root user.
 FROM gcr.io/distroless/static-debian13:nonroot

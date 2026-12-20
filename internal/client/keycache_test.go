@@ -7,8 +7,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/Rimaz17/RateGuard/internal/client"
-	"github.com/Rimaz17/RateGuard/internal/domain"
+	"github.com/aryixa/rate-limiter/internal/client"
+	"github.com/aryixa/rate-limiter/internal/domain"
 )
 
 // stubKeys stands in for the api_keys repository; the real one is covered

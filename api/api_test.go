@@ -4,7 +4,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/Rimaz17/RateGuard/api"
+	"github.com/aryixa/rate-limiter/api"
 )
 
 func TestOpenAPIIsTheContract(t *testing.T) {

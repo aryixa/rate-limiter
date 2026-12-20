@@ -12,9 +12,9 @@ import (
 
 	"github.com/jackc/pgx/v5/pgxpool"
 
-	"github.com/Rimaz17/RateGuard/internal/client"
-	"github.com/Rimaz17/RateGuard/internal/domain"
-	"github.com/Rimaz17/RateGuard/internal/storage/postgres"
+	"github.com/aryixa/rate-limiter/internal/client"
+	"github.com/aryixa/rate-limiter/internal/domain"
+	"github.com/aryixa/rate-limiter/internal/storage/postgres"
 )
 
 var fullKeyShape = regexp.MustCompile(`^rg_[a-z0-9]{1,3}_[a-z2-7]{16}_[a-z2-7]{52}$`)

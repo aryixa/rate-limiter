@@ -78,11 +78,11 @@ migrate-version: .env ## Print the compose database's schema version
 
 .PHONY: build
 build: ## Build the binary into bin/
-	go build -trimpath -o $(BINARY) ./cmd/rateguard
+	go build -trimpath -o $(BINARY) ./cmd/rate-limiter
 
 .PHONY: run
 run: ## Run the service on the host using the current environment
-	go run ./cmd/rateguard
+	go run ./cmd/rate-limiter
 
 .PHONY: test
 test: ## Run unit tests with the race detector

@@ -7,7 +7,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/Rimaz17/RateGuard/internal/limiter"
+	"github.com/aryixa/rate-limiter/internal/limiter"
 )
 
 // These tests are meant for -race, which every test run uses here.

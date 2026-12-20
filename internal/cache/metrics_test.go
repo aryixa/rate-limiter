@@ -8,7 +8,7 @@ import (
 	"github.com/prometheus/client_golang/prometheus"
 	"github.com/prometheus/client_golang/prometheus/testutil"
 
-	"github.com/Rimaz17/RateGuard/internal/cache"
+	"github.com/aryixa/rate-limiter/internal/cache"
 )
 
 func TestMetricsCountHitsAndMisses(t *testing.T) {

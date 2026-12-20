@@ -9,7 +9,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/Rimaz17/RateGuard/internal/config"
+	"github.com/aryixa/rate-limiter/internal/config"
 )
 
 // These stand in for the variables that have no default.

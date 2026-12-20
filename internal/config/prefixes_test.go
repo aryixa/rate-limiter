@@ -4,7 +4,7 @@ import (
 	"net/netip"
 	"testing"
 
-	"github.com/Rimaz17/RateGuard/internal/config"
+	"github.com/aryixa/rate-limiter/internal/config"
 )
 
 func TestPrefixesUnmarshalText(t *testing.T) {

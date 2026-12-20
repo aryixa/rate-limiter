@@ -4,7 +4,7 @@ import (
 	"context"
 	"sync"
 
-	"github.com/Rimaz17/RateGuard/internal/domain"
+	"github.com/aryixa/rate-limiter/internal/domain"
 )
 
 // fakeStore stands in for the Postgres repositories behind the resolver

@@ -7,8 +7,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/Rimaz17/RateGuard/internal/domain"
-	httptransport "github.com/Rimaz17/RateGuard/internal/transport/http"
+	"github.com/aryixa/rate-limiter/internal/domain"
+	httptransport "github.com/aryixa/rate-limiter/internal/transport/http"
 )
 
 const ruleLogin = "01a1a2fb-68ca-772e-a1e6-0729728300e1"

@@ -9,8 +9,8 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/Rimaz17/RateGuard/internal/domain"
-	"github.com/Rimaz17/RateGuard/internal/limiter"
+	"github.com/aryixa/rate-limiter/internal/domain"
+	"github.com/aryixa/rate-limiter/internal/limiter"
 )
 
 // The resolver is stubbed: which limit applies is the policy package's job,

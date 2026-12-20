@@ -13,7 +13,7 @@ import (
 
 	"github.com/redis/go-redis/v9"
 
-	"github.com/Rimaz17/RateGuard/internal/limiter"
+	"github.com/aryixa/rate-limiter/internal/limiter"
 )
 
 // These tests run the bucket script on a real Redis: Lua number formatting,

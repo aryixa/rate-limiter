@@ -13,7 +13,7 @@ import (
 	"testing"
 	"time"
 
-	httptransport "github.com/Rimaz17/RateGuard/internal/transport/http"
+	httptransport "github.com/aryixa/rate-limiter/internal/transport/http"
 )
 
 // serveOnSocket serves the node's router on a Unix socket as main does with

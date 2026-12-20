@@ -6,7 +6,7 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/Rimaz17/RateGuard/internal/domain"
+	"github.com/aryixa/rate-limiter/internal/domain"
 )
 
 // compiledPolicy is a policy ready for decisions: its patterns parsed, its

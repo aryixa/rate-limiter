@@ -11,8 +11,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/Rimaz17/RateGuard/internal/domain"
-	httptransport "github.com/Rimaz17/RateGuard/internal/transport/http"
+	"github.com/aryixa/rate-limiter/internal/domain"
+	httptransport "github.com/aryixa/rate-limiter/internal/transport/http"
 )
 
 // stubAuth accepts one key. The real authenticator on a real database is

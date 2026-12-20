@@ -7,7 +7,7 @@ import (
 	"strconv"
 	"time"
 
-	"github.com/Rimaz17/RateGuard/internal/domain"
+	"github.com/aryixa/rate-limiter/internal/domain"
 )
 
 // UsageReporter answers usage queries. *analytics.Reporter satisfies it: it

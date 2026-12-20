@@ -15,7 +15,7 @@ import (
 	"testing"
 	"time"
 
-	httptransport "github.com/Rimaz17/RateGuard/internal/transport/http"
+	httptransport "github.com/aryixa/rate-limiter/internal/transport/http"
 )
 
 // The service ships as a Linux image, and these tests depend on Unix socket

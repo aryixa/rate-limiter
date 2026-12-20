@@ -14,7 +14,7 @@ import (
 	"github.com/jackc/pgx/v5"
 	"github.com/jackc/pgx/v5/stdlib"
 
-	"github.com/Rimaz17/RateGuard/migrations"
+	"github.com/aryixa/rate-limiter/migrations"
 )
 
 // migrateConnectTimeout stops the migrate command hanging on the operating

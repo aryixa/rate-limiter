@@ -11,7 +11,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/Rimaz17/RateGuard/internal/limiter"
+	"github.com/aryixa/rate-limiter/internal/limiter"
 )
 
 // The primary is stubbed here with a store that can be made to fail. The

@@ -27,7 +27,7 @@ import (
 	"github.com/testcontainers/testcontainers-go"
 	"github.com/testcontainers/testcontainers-go/wait"
 
-	"github.com/Rimaz17/RateGuard/internal/storage/postgres"
+	"github.com/aryixa/rate-limiter/internal/storage/postgres"
 )
 
 // postgresImage must match docker-compose.yml so the tests run against what

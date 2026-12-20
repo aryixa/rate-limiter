@@ -7,7 +7,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/Rimaz17/RateGuard/internal/cache"
+	"github.com/aryixa/rate-limiter/internal/cache"
 )
 
 var (

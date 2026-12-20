@@ -15,11 +15,11 @@ import (
 
 	"github.com/jackc/pgx/v5/pgxpool"
 
-	"github.com/Rimaz17/RateGuard/internal/client"
-	"github.com/Rimaz17/RateGuard/internal/domain"
-	"github.com/Rimaz17/RateGuard/internal/policy"
-	"github.com/Rimaz17/RateGuard/internal/storage/postgres"
-	httptransport "github.com/Rimaz17/RateGuard/internal/transport/http"
+	"github.com/aryixa/rate-limiter/internal/client"
+	"github.com/aryixa/rate-limiter/internal/domain"
+	"github.com/aryixa/rate-limiter/internal/policy"
+	"github.com/aryixa/rate-limiter/internal/storage/postgres"
+	httptransport "github.com/aryixa/rate-limiter/internal/transport/http"
 )
 
 // instance is one RateGuard process as main wires it, minus the decision

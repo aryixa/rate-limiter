@@ -7,7 +7,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/Rimaz17/RateGuard/internal/storage/postgres"
+	"github.com/aryixa/rate-limiter/internal/storage/postgres"
 )
 
 // TestDecisionsSurviveAPostgresOutage cuts one instance off from Postgres

@@ -6,8 +6,8 @@ import (
 	"net/http"
 	"testing"
 
-	"github.com/Rimaz17/RateGuard/internal/domain"
-	httptransport "github.com/Rimaz17/RateGuard/internal/transport/http"
+	"github.com/aryixa/rate-limiter/internal/domain"
+	httptransport "github.com/aryixa/rate-limiter/internal/transport/http"
 )
 
 type assignment struct{ clientID, policyID string }

@@ -7,7 +7,7 @@ import (
 	"strconv"
 	"testing"
 
-	rateguard "github.com/Rimaz17/RateGuard/examples/go-middleware"
+	rateguard "github.com/aryixa/rate-limiter/examples/go-middleware"
 )
 
 // TestE2E protects a handler with the middleware against a real RateGuard.

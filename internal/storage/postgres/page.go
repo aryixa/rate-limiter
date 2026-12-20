@@ -3,7 +3,7 @@ package postgres
 import (
 	"fmt"
 
-	"github.com/Rimaz17/RateGuard/internal/domain"
+	"github.com/aryixa/rate-limiter/internal/domain"
 )
 
 // afterParam turns a page cursor into a query parameter: NULL for the first

@@ -10,8 +10,8 @@ import (
 	"strconv"
 	"syscall"
 
-	"github.com/Rimaz17/RateGuard/internal/config"
-	"github.com/Rimaz17/RateGuard/internal/storage/postgres"
+	"github.com/aryixa/rate-limiter/internal/config"
+	"github.com/aryixa/rate-limiter/internal/storage/postgres"
 )
 
 const migrateUsage = "migrate up | migrate down [N] | migrate version"

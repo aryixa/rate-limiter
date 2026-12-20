@@ -8,8 +8,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/Rimaz17/RateGuard/internal/limiter"
-	httptransport "github.com/Rimaz17/RateGuard/internal/transport/http"
+	"github.com/aryixa/rate-limiter/internal/limiter"
+	httptransport "github.com/aryixa/rate-limiter/internal/transport/http"
 )
 
 // timer records which decision operations were timed.

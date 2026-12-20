@@ -8,7 +8,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/Rimaz17/RateGuard/internal/config"
+	"github.com/aryixa/rate-limiter/internal/config"
 )
 
 func TestSecretNeverRendersItsValue(t *testing.T) {

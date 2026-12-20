@@ -16,7 +16,7 @@ import (
 	"testing"
 	"time"
 
-	rateguard "github.com/Rimaz17/RateGuard/examples/go-middleware"
+	rateguard "github.com/aryixa/rate-limiter/examples/go-middleware"
 )
 
 // fakeRateGuard answers /v1/check with a fixed status and body, and records

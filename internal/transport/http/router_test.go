@@ -10,7 +10,7 @@ import (
 	"testing"
 	"time"
 
-	httptransport "github.com/Rimaz17/RateGuard/internal/transport/http"
+	httptransport "github.com/aryixa/rate-limiter/internal/transport/http"
 )
 
 func newTestServer(t *testing.T) *httptest.Server {

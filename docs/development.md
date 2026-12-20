@@ -47,7 +47,7 @@ the [README](../README.md#quickstart).
 ## Layout
 
 ```
-cmd/rateguard/            composition root: wiring and the migrate subcommand
+cmd/rate-limiter/         composition root: wiring and the migrate subcommand
 internal/config/          environment configuration and validation
 internal/domain/          entities and sentinel errors; standard library only
 internal/client/          client registration, API key issue, rotation and authentication

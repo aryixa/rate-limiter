@@ -17,7 +17,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/Rimaz17/RateGuard/internal/domain"
+	"github.com/aryixa/rate-limiter/internal/domain"
 )
 
 // DefaultMaxSlots is how many distinct (minute, caller) counts a Recorder

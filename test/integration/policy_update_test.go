@@ -7,8 +7,8 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/Rimaz17/RateGuard/internal/domain"
-	"github.com/Rimaz17/RateGuard/internal/storage/postgres"
+	"github.com/aryixa/rate-limiter/internal/domain"
+	"github.com/aryixa/rate-limiter/internal/storage/postgres"
 )
 
 func ptr[T any](v T) *T { return &v }

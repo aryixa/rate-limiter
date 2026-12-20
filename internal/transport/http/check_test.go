@@ -15,9 +15,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/Rimaz17/RateGuard/internal/domain"
-	"github.com/Rimaz17/RateGuard/internal/limiter"
-	httptransport "github.com/Rimaz17/RateGuard/internal/transport/http"
+	"github.com/aryixa/rate-limiter/internal/domain"
+	"github.com/aryixa/rate-limiter/internal/limiter"
+	httptransport "github.com/aryixa/rate-limiter/internal/transport/http"
 )
 
 // stubDecider answers with a fixed decision and records what it was asked.

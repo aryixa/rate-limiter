@@ -12,8 +12,8 @@ import (
 
 	"github.com/jackc/pgx/v5"
 
-	"github.com/Rimaz17/RateGuard/internal/storage/postgres"
-	"github.com/Rimaz17/RateGuard/migrations"
+	"github.com/aryixa/rate-limiter/internal/storage/postgres"
+	"github.com/aryixa/rate-limiter/migrations"
 )
 
 func newMigrator(t *testing.T, dbURL string) *postgres.Migrator {

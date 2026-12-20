@@ -9,8 +9,8 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/Rimaz17/RateGuard/internal/domain"
-	"github.com/Rimaz17/RateGuard/internal/policy"
+	"github.com/aryixa/rate-limiter/internal/domain"
+	"github.com/aryixa/rate-limiter/internal/policy"
 )
 
 // The repositories behind the service are stubbed: these tests cover what

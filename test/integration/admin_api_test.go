@@ -15,7 +15,7 @@ import (
 
 	"github.com/jackc/pgx/v5/pgxpool"
 
-	httptransport "github.com/Rimaz17/RateGuard/internal/transport/http"
+	httptransport "github.com/aryixa/rate-limiter/internal/transport/http"
 )
 
 const testAdminToken = "integration-admin-token-0123456789"

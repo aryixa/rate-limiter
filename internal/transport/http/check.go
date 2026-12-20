@@ -10,8 +10,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/Rimaz17/RateGuard/internal/domain"
-	"github.com/Rimaz17/RateGuard/internal/limiter"
+	"github.com/aryixa/rate-limiter/internal/domain"
+	"github.com/aryixa/rate-limiter/internal/limiter"
 )
 
 // Limits on the decision request (ADR 0015). Its body is a method and a

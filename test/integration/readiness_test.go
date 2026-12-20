@@ -16,8 +16,8 @@ import (
 	"github.com/testcontainers/testcontainers-go"
 	"github.com/testcontainers/testcontainers-go/wait"
 
-	"github.com/Rimaz17/RateGuard/internal/storage/postgres"
-	httptransport "github.com/Rimaz17/RateGuard/internal/transport/http"
+	"github.com/aryixa/rate-limiter/internal/storage/postgres"
+	httptransport "github.com/aryixa/rate-limiter/internal/transport/http"
 )
 
 // redisImage must match docker-compose.yml.

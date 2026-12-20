@@ -5,7 +5,7 @@ import (
 	"path"
 	"strings"
 
-	"github.com/Rimaz17/RateGuard/internal/domain"
+	"github.com/aryixa/rate-limiter/internal/domain"
 )
 
 // MaxPatternLen bounds an endpoint rule's path pattern, in bytes.

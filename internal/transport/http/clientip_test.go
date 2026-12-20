@@ -7,8 +7,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/Rimaz17/RateGuard/internal/config"
-	httptransport "github.com/Rimaz17/RateGuard/internal/transport/http"
+	"github.com/aryixa/rate-limiter/internal/config"
+	httptransport "github.com/aryixa/rate-limiter/internal/transport/http"
 )
 
 func proxies(t *testing.T, cidrs string) config.Prefixes {

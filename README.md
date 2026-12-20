@@ -16,21 +16,6 @@ can use it.
 
 ## Architecture
 
-```
- client ──▶ your app ──POST /v1/check──▶ ┌─ Rate Limiter (× N, or a sidecar) ───────────┐
-               ▲                         │ 1. identify   API key cache, or client IP │
-               └──── 200 or 429 ─────────┤ 2. resolve    policy cache, 10s + pub/sub │
-                   + X-RateLimit-*       │ 3. take       one Lua script ─────────────┼──▶ Redis
-                                         │      (breaker: local bucket if Redis down)│      rg:bucket:*   token buckets
-                                         │ 4. count      in memory, no I/O           │      rg:usage:*    usage counts
-                                         ├────────── off the hot path ───────────────┤      rg:policy:invalidate
-                                         │ flusher, 1s   usage counts ───────────────┼──▶ Redis
-                                         │ rollup, 10s   Redis ──▶ usage_rollups ────┼──▶ PostgreSQL
-                                         │ admin API, GET /v1/analytics/usage ───────┼──▶   clients, api_keys,
-                                         │ /metrics  /healthz  /readyz               │      policies, endpoint_rules,
-                                         └───────────────────────────────────────────┘      usage_rollups
-```
-
 Your service returns `429 Too Many Requests` to its own client when Rate Limiter says no.
 
 - **Hot path** (`/v1/check`): the caller's key and policy come from in-process caches,
@@ -79,7 +64,7 @@ build or test outside Docker.
 
 ```bash
 git clone https://github.com/aryixa/rate-limiter.git
-cd Rate Limiter
+cd rate-limiter
 make up      # creates .env, builds, applies migrations, starts, waits for health checks
 make smoke   # GET /healthz and GET /readyz, expects 200 from both
 ```
@@ -123,7 +108,7 @@ curl -i http://127.0.0.1:8080/readyz
 **Next:** the [guide](docs/guide.md) covers key rotation, plans and endpoint rules, the
 decision contract, the Go middleware, sidecars, analytics and observability.
 
-**Testing guide:** [docs/Rate Limiter-Testing-Guide.pdf](docs/Rate Limiter-Testing-Guide.pdf)
+**Testing guide:** [docs/Rate-Limiter-Testing-Guide.pdf](docs/Rate-Limiter-Testing-Guide.pdf)
 is a step-by-step guide to testing every feature on Windows with Postman: setup for a
 first-time Go user, then each request to send and the result to expect, the Redis and
 Postgres failure tests, and the automated test commands. Its source is

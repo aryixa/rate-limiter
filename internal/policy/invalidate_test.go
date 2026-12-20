@@ -4,7 +4,7 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/Rimaz17/RateGuard/internal/policy"
+	"github.com/aryixa/rate-limiter/internal/policy"
 )
 
 // recordingInvalidator records what it was asked to drop.

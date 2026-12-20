@@ -5,7 +5,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/Rimaz17/RateGuard/internal/storage/postgres"
+	"github.com/aryixa/rate-limiter/internal/storage/postgres"
 )
 
 func TestNewPoolAppliesLimitsWithoutConnecting(t *testing.T) {

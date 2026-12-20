@@ -1,4 +1,4 @@
-module github.com/Rimaz17/RateGuard
+module github.com/aryixa/rate-limiter
 
 go 1.27.3
 

@@ -3,7 +3,7 @@ package httptransport
 import (
 	"time"
 
-	"github.com/Rimaz17/RateGuard/internal/domain"
+	"github.com/aryixa/rate-limiter/internal/domain"
 )
 
 // Wire types for the admin API. They are kept apart from the domain types

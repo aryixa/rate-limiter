@@ -4,8 +4,8 @@ import (
 	"context"
 	"time"
 
-	"github.com/Rimaz17/RateGuard/internal/cache"
-	"github.com/Rimaz17/RateGuard/internal/domain"
+	"github.com/aryixa/rate-limiter/internal/cache"
+	"github.com/aryixa/rate-limiter/internal/domain"
 )
 
 // DefaultKeyTTL is how long a cached key lives without an invalidation: the

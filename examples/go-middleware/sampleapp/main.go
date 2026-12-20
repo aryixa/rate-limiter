@@ -13,7 +13,7 @@ import (
 	"os"
 	"time"
 
-	rateguard "github.com/Rimaz17/RateGuard/examples/go-middleware"
+	rateguard "github.com/aryixa/rate-limiter/examples/go-middleware"
 )
 
 func main() {

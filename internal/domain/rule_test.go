@@ -3,7 +3,7 @@ package domain_test
 import (
 	"testing"
 
-	"github.com/Rimaz17/RateGuard/internal/domain"
+	"github.com/aryixa/rate-limiter/internal/domain"
 )
 
 func TestRefillRates(t *testing.T) {

@@ -6,10 +6,10 @@ import (
 	"github.com/prometheus/client_golang/prometheus"
 	"github.com/prometheus/client_golang/prometheus/collectors"
 
-	"github.com/Rimaz17/RateGuard/internal/analytics"
-	"github.com/Rimaz17/RateGuard/internal/cache"
-	"github.com/Rimaz17/RateGuard/internal/limiter"
-	httptransport "github.com/Rimaz17/RateGuard/internal/transport/http"
+	"github.com/aryixa/rate-limiter/internal/analytics"
+	"github.com/aryixa/rate-limiter/internal/cache"
+	"github.com/aryixa/rate-limiter/internal/limiter"
+	httptransport "github.com/aryixa/rate-limiter/internal/transport/http"
 )
 
 // cacheAPIKey names the API key cache in rateguard_cache_lookups_total. The
